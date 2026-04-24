@@ -1,0 +1,51 @@
+OrderID,Product,Category,Quantity,UnitPrice,TotalSale,SaleDate,Region,CustomerType,PaymentMethod,Discount
+1001,Laptop,Electronics,2,75000,150000,2024-01-15,North,Business,Credit Card,5
+1002,Mouse,Accessories,10,500,5000,2024-01-15,South,Individual,UPI,0
+1003,Keyboard,Accessories,5,1200,6000,2024-01-16,East,Business,Debit Card,3
+1004,Monitor,Electronics,3,15000,45000,2024-01-16,West,Individual,Credit Card,7
+1005,Printer,Electronics,1,12000,12000,2024-01-17,North,Individual,Cash,0
+1006,Headphones,Accessories,8,2500,20000,2024-01-17,South,Business,UPI,10
+1007,Webcam,Accessories,4,3000,12000,2024-01-18,East,Individual,Credit Card,5
+1008,USB Drive,Storage,20,800,16000,2024-01-18,West,Business,Debit Card,0
+1009,External HDD,Storage,6,4500,27000,2024-01-19,North,Individual,Credit Card,8
+1010,Tablet,Electronics,3,25000,75000,2024-01-19,South,Business,UPI,12
+1011,Smartphone,Electronics,5,45000,225000,2024-01-20,East,Individual,Credit Card,15
+1012,Charger,Accessories,15,1000,15000,2024-01-20,West,Business,Cash,0
+1013,Mouse Pad,Accessories,25,200,5000,2024-01-21,North,Individual,UPI,0
+1014,Speaker,Electronics,4,8000,32000,2024-01-21,South,Business,Debit Card,10
+1015,Router,Networking,3,3500,10500,2024-01-22,East,Individual,Credit Card,5
+1016,Switch,Networking,6,2000,12000,2024-01-22,West,Business,UPI,0
+1017,LAN Cable,Networking,30,300,9000,2024-01-23,North,Individual,Cash,0
+1018,Power Bank,Accessories,10,2500,25000,2024-01-23,South,Business,Credit Card,8
+1019,Microphone,Accessories,2,5000,10000,2024-01-24,East,Individual,Debit Card,0
+1020,Desk Lamp,Furniture,7,1500,10500,2024-01-24,West,Business,UPI,5
+1021,Office Chair,Furniture,2,8500,17000,2024-01-25,North,Individual,Credit Card,10
+1022,Standing Desk,Furniture,1,25000,25000,2024-01-25,South,Business,Credit Card,15
+1023,Laptop Bag,Accessories,12,1500,18000,2024-01-26,East,Individual,Cash,0
+1024,Screen Protector,Accessories,40,300,12000,2024-01-26,West,Business,UPI,0
+1025,Cleaning Kit,Accessories,15,600,9000,2024-01-27,North,Individual,Debit Card,5
+1026,Wireless Mouse,Accessories,8,1200,9600,2024-01-27,South,Business,Credit Card,7
+1027,Mechanical Keyboard,Accessories,4,3500,14000,2024-01-28,East,Individual,UPI,10
+1028,Gaming Mouse,Accessories,6,2800,16800,2024-01-28,West,Business,Credit Card,12
+1029,LED Monitor,Electronics,5,18000,90000,2024-01-29,North,Individual,Debit Card,15
+1030,SSD 1TB,Storage,10,7500,75000,2024-01-29,South,Business,Credit Card,8
+1031,RAM 16GB,Components,8,4500,36000,2024-01-30,East,Individual,UPI,0
+1032,Graphics Card,Components,2,35000,70000,2024-01-30,West,Business,Credit Card,5
+1033,Processor,Components,3,28000,84000,2024-01-31,North,Individual,Debit Card,10
+1034,Motherboard,Components,4,15000,60000,2024-01-31,South,Business,Credit Card,7
+1035,Power Supply,Components,5,5500,27500,2024-02-01,East,Individual,Cash,0
+1036,PC Case,Components,3,4000,12000,2024-02-01,West,Business,UPI,5
+1037,Cooling Fan,Components,10,1200,12000,2024-02-02,North,Individual,Credit Card,0
+1038,Thermal Paste,Components,20,500,10000,2024-02-02,South,Business,Debit Card,0
+1039,Webcam HD,Accessories,7,4500,31500,2024-02-03,East,Individual,UPI,8
+1040,USB Hub,Accessories,12,1500,18000,2024-02-03,West,Business,Credit Card,5
+1041,Bluetooth Adapter,Accessories,15,800,12000,2024-02-04,North,Individual,Cash,0
+1042,Network Card,Networking,6,2500,15000,2024-02-04,South,Business,Debit Card,10
+1043,Surge Protector,Accessories,10,1200,12000,2024-02-05,East,Individual,Credit Card,0
+1044,Cable Management,Accessories,25,400,10000,2024-02-05,West,Business,UPI,0
+1045,Monitor Arm,Furniture,4,3500,14000,2024-02-06,North,Individual,Debit Card,7
+1046,Keyboard Wrist Rest,Accessories,15,600,9000,2024-02-06,South,Business,Credit Card,0
+1047,Mouse Bungee,Accessories,10,500,5000,2024-02-07,East,Individual,UPI,0
+1048,RGB Strip,Accessories,8,1000,8000,2024-02-07,West,Business,Cash,5
+1049,Screwdriver Set,Tools,5,1500,7500,2024-02-08,North,Individual,Credit Card,0
+1050,Anti-Static Bracelet,Tools,12,400,4800,2024-02-08,South,Business,Debit Card,0
